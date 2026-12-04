@@ -18,21 +18,6 @@
     combos {
         compatible = "zmk,combos";
 
-        tab {
-            bindings = <&kp TAB>;
-            key-positions = <11 12>;
-        };
-
-        shift_tab {
-            bindings = <&kp LS(TAB)>;
-            key-positions = <10 11 12>;
-        };
-
-        tab2 {
-            bindings = <&kp TAB>;
-            key-positions = <11 10>;
-        };
-
         double_quotation {
             bindings = <&kp DOUBLE_QUOTES>;
             key-positions = <20 21>;
@@ -106,11 +91,6 @@
         kara {
             bindings = <&kp RS(EQUAL)>;
             key-positions = <8 7>;
-        };
-
-        shift-tab2 {
-            bindings = <&kp LS(TAB)>;
-            key-positions = <11 13 12>;
         };
     };
 
